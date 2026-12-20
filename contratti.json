@@ -1,0 +1,1280 @@
+{
+ "versione": "20/12/2026",
+ "ccnl": {
+  "multi": {
+   "nome": "Multiservizi / Pulizie",
+   "dataVigor": "01/10/2026",
+   "scadenza": "31/12/2028",
+   "prossima": "Prossimo aumento: maggio 2027 (poi dicembre 2027, luglio 2028, ottobre 2028, marzo 2029)",
+   "prossimaData": "01/05/2027",
+   "verificato": "20/12/2026",
+   "fonteUrl": [
+    [
+     "Accordo integrativo 06/08/2025 – tabelle (Dottrinalavoro)",
+     "https://www.dottrinalavoro.it/wp-content/uploads/2025/08/AccordoIntegrativoTabelleRetributive_CCNLServPul_ServIntegr_Multiservizi_0608251-1.pdf"
+    ],
+    [
+     "Sintesi CCNL e mansioni (TuttoCalcolo)",
+     "https://tuttocalcolo.it/ccnl/multiservizi-pulizie"
+    ]
+   ],
+   "fonte": "CCNL Servizi di Pulizia / Servizi Integrati-Multiservizi (Agci-Servizi, Confcooperative Lavoro e Servizi, Legacoop Produzione e Servizi, Unionservizi Confapi – Filcams-CGIL, Fisascat-CISL, Uiltrasporti-UIL). Rinnovo 13/06/2025 (vigenza 2025-2028); minimi dalla tranche di ottobre 2026 (accordo integrativo 06/08/2025). 14 mensilità.",
+   "funzioneQuadro": 25.82,
+   "livelli": [
+    {
+     "key": "Q",
+     "label": "Quadro (par. 220)",
+     "minimo": 1794.72,
+     "conting": 532.06,
+     "edr": 10.33,
+     "desc": "Quadro: funzioni direttive con esperienza prolungata e coordinamento di servizi fondamentali per l'impresa. Percepisce un'indennità di funzione di 25,82 €/mese."
+    },
+    {
+     "key": "7",
+     "label": "7° Livello (par. 201)",
+     "minimo": 1639.72,
+     "conting": 532.06,
+     "edr": 10.33,
+     "desc": "7° Livello: funzioni direttive; impiegati direttivi responsabili di risultati e obiettivi."
+    },
+    {
+     "key": "6",
+     "label": "6° Livello (par. 174)",
+     "minimo": 1419.46,
+     "conting": 524.77,
+     "edr": 10.33,
+     "desc": "6° Livello: impiegato di concetto, coordinatore di servizi, ispettore, contabile, assistente di direzione."
+    },
+    {
+     "key": "5",
+     "label": "5° Livello (par. 140)",
+     "minimo": 1142.08,
+     "conting": 518.53,
+     "edr": 10.33,
+     "desc": "5° Livello: responsabile di gruppi operativi, supervisore, manutentore polivalente, addetto alla disinfestazione con sostanze chimiche, programmatore."
+    },
+    {
+     "key": "4",
+     "label": "4° Livello (par. 128)",
+     "minimo": 1044.2,
+     "conting": 517.5,
+     "edr": 10.33,
+     "desc": "4° Livello: caposquadra che lavora anche manualmente, autista con patente C, magazziniere, operaio specializzato manutentore, contabile d'ordine, segretario."
+    },
+    {
+     "key": "3",
+     "label": "3° Livello (par. 118)",
+     "minimo": 962.63,
+     "conting": 515.42,
+     "edr": 10.33,
+     "desc": "3° Livello: pulitore che usa macchine industriali o piattaforme aeree, addetto alla pulitura di facciate, conducente di autospazzatrici (patente B), addetto a potature e trattamento alberi, impiegato esecutivo (dopo 18 mesi)."
+    },
+    {
+     "key": "2",
+     "label": "2° Livello (par. 109)",
+     "minimo": 889.21,
+     "conting": 513.96,
+     "edr": 10.33,
+     "desc": "2° Livello: addetto alle pulizie (anche vetri, lucidatrici, aspiratori), addetto alle pulizie di sale operatorie, operaio comune del verde, portiere, custode, facchino, fattorino, centralinista. È il livello medio di settore (parametro 109) e quello di ingresso per i nuovi assunti dopo 9 mesi al 1° livello."
+    },
+    {
+     "key": "1",
+     "label": "1° Livello (par. 100)",
+     "minimo": 815.79,
+     "conting": 512.71,
+     "edr": 10.33,
+     "desc": "1° Livello: guardiano, manovale non addetto alle pulizie. Livello di ingresso (per i primi 9 mesi dei nuovi assunti destinati al 2° livello)."
+    }
+   ],
+   "tredicesima": true,
+   "quattordicesima": true
+  },
+  "logistica": {
+   "nome": "Logistica, Trasporto Merci e Spedizione",
+   "dataVigor": "01/01/2026",
+   "scadenza": "31/12/2027",
+   "prossima": "Prossime tranche: 01/01/2027 (solo EPA) e 01/06/2027 (minimo + EPA). Personale non viaggiante; per il viaggiante servono le tabelle dedicate. In « Contingenza » è riportato l’EPA (Elemento Professionale d’Area).",
+   "prossimaData": "01/01/2027",
+   "verificato": "20/12/2026",
+   "fonteUrl": [
+    [
+     "Testo Unico CCNL Logistica 06/12/2024 (Legacoop)",
+     "https://www.legacoop.coop/wp-content/uploads/2025/10/Nuovo-Testo-Unico-del-CCNL-logistica-trasporto-e-spedizione.pdf"
+    ],
+    [
+     "Circolare Legacoop – tabella aumenti",
+     "https://legacoop.coop/wp-content/uploads/2024/12/Circolare-rinnovo-ccnl-merci-e-logistica-6-dicembre-.pdf"
+    ]
+   ],
+   "fonte": "CCNL Logistica, Trasporto Merci e Spedizione (CNEL I100), rinnovo 06/12/2024 – Filt-CGIL, Fit-CISL, Uiltrasporti con Confetra e altre associazioni datoriali e cooperative; minimi + EPA dal 01/01/2026 (Testo Unico ufficiale). 14 mensilità; EDR ex 2021 su 13 mensilità. Indennità Quadri 51,65 €/mese.",
+   "funzioneQuadro": 51.65,
+   "livelli": [
+    {
+     "key": "Q",
+     "label": "Quadro (par. 169)",
+     "minimo": 2528.31,
+     "conting": 46.67,
+     "edr": 12.8,
+     "desc": "Quadro: attività direttive di rilevante importanza con alta responsabilità sui risultati (unità con oltre 40 dipendenti e almeno 8 impiegati)."
+    },
+    {
+     "key": "1",
+     "label": "1° Livello (par. 159)",
+     "minimo": 2374.79,
+     "conting": 36.67,
+     "edr": 12.05,
+     "desc": "1° Livello: impiegati con funzioni direttive non da Quadro o mansioni di concetto con ampia autonomia. Es.: responsabile di filiale, capo contabile, responsabile ICT."
+    },
+    {
+     "key": "2",
+     "label": "2° Livello (par. 146)",
+     "minimo": 2181.55,
+     "conting": 36.67,
+     "edr": 11.06,
+     "desc": "2° Livello: mansioni di concetto con autonomia nei limiti delle direttive. Es.: spedizioniere coadiutore, contabili, magazzinieri con responsabilità del carico."
+    },
+    {
+     "key": "3S",
+     "label": "3° Livello Super (par. 132)",
+     "minimo": 1970.37,
+     "conting": 30,
+     "edr": 10,
+     "desc": "3° Super: mansioni di concetto o tecnico-pratiche con guida di altri lavoratori; operai ad alta specializzazione (guida di mezzi impegnativi, riparazione motori)."
+    },
+    {
+     "key": "3",
+     "label": "3° Livello (par. 128)",
+     "minimo": 1916.84,
+     "conting": 30,
+     "edr": 9.7,
+     "desc": "3° Livello: attività con preparazione da diploma o esperienza e autonomia nell’esecuzione. Es.: conducenti di carrelli elevatori oltre 30 quintali, impiegati di cassa."
+    },
+    {
+     "key": "4",
+     "label": "4° Livello (par. 122)",
+     "minimo": 1823.56,
+     "conting": 26.67,
+     "edr": 9.24,
+     "desc": "4° Livello: lavori delicati e complessi con tirocinio, o mansioni d’ordine con responsabilità limitata. Es.: operai di magazzino con mansioni multiple, addetto alla preparazione ordini."
+    },
+    {
+     "key": "4J",
+     "label": "4° Livello Junior (par. 119)",
+     "minimo": 1776.25,
+     "conting": 26.67,
+     "edr": 9.02,
+     "desc": "4° Junior: lavori che richiedono conoscenze tecniche e capacità pratiche; movimentazione con mezzi di sollevamento complessi, senza patente per aree pubbliche."
+    },
+    {
+     "key": "5",
+     "label": "5° Livello (par. 116)",
+     "minimo": 1738.31,
+     "conting": 23.33,
+     "edr": 8.79,
+     "desc": "5° Livello: lavori qualificati su procedure predeterminate. Picking, uso di mezzi meccanici o elettrici di limitata complessità, facchino qualificato."
+    },
+    {
+     "key": "6",
+     "label": "6° Livello (par. 109)",
+     "minimo": 1625.41,
+     "conting": 23.33,
+     "edr": 8.26,
+     "desc": "6° Livello: attività produttive con limitate conoscenze e senza autonomia. Movimentazione con mezzi semplici, facchino semplice."
+    }
+   ],
+   "tredicesima": true,
+   "quattordicesima": true
+  },
+  "commercio": {
+   "nome": "Commercio – Terziario, Distribuzione e Servizi",
+   "dataVigor": "01/11/2026",
+   "prossima": "Prossima tranche minimi: 01/02/2027. Contratto in scadenza il 31/03/2027 (piattaforma di rinnovo in corso). Contingenza e terzo elemento da sommare al minimo.",
+   "prossimaData": "01/02/2027",
+   "verificato": "20/12/2026",
+   "fonteUrl": [
+    [
+     "Scheda CNEL H011 Commercio-Confcommercio",
+     "https://www.cs.camcom.it//sites/default/files/uploaded/Promocosenza/Societa_trasparente/Personale/Commercio%20-%20Confcommercio%20-%20CNEL%20H011.pdf"
+    ],
+    [
+     "Tabelle retributive (leggeinchiaro)",
+     "https://leggeinchiaro.it/ccnl-commercio-confcommercio-tabelle-retributive/"
+    ],
+    [
+     "Tabelle (ilccnl.it)",
+     "https://ilccnl.it/ccnl/terziario---confcommercio/commercio---confcommercio/tabelleretributive"
+    ]
+   ],
+   "funzioneQuadro": 260.76,
+   "scadenza": "31/03/2027",
+   "fonte": "CCNL Terziario Distribuzione e Servizi, rinnovo 22/03/2024, testo unificato 03/02/2026 (Confcommercio / FILCAMS-CGIL, FISASCAT-CISL, UILTuCS) – minimi dal 01/11/2026. 14 mensilità.",
+   "livelli": [
+    {
+     "key": "Q",
+     "label": "Quadro",
+     "minimo": 2243.85,
+     "conting": 540.37,
+     "edr": 10.33,
+     "desc": "Quadro: figure apicali con funzioni direttive, elevata autonomia e responsabilità di risultato. Responsabili di funzione aziendale, direttori di punto vendita di grandi dimensioni, responsabili commerciali. Gestione budget e personale."
+    },
+    {
+     "key": "1",
+     "label": "1° Livello",
+     "minimo": 2021.28,
+     "conting": 537.52,
+     "edr": 10.33,
+     "desc": "1° Livello: personale direttivo con alta specializzazione. Responsabili d'area, direttori di filiale, responsabili commerciali senior. Coordinamento di funzioni e team operativi, interfaccia con direzione."
+    },
+    {
+     "key": "2",
+     "label": "2° Livello",
+     "minimo": 1748.39,
+     "conting": 532.54,
+     "edr": 10.33,
+     "desc": "2° Livello: impiegati con alta specializzazione tecnico-amministrativa. Specialisti IT, analisti, responsabili di settore, esperti di prodotto/servizi, professionisti commerciali qualificati."
+    },
+    {
+     "key": "3",
+     "label": "3° Livello",
+     "minimo": 1494.41,
+     "conting": 527.9,
+     "edr": 10.33,
+     "desc": "3° Livello: impiegati con mansioni di concetto specialistiche. Addetti contabilità/amministrazione, buyer, addetti acquisti, impiegati commerciali, addetti marketing operativo."
+    },
+    {
+     "key": "4",
+     "label": "4° Livello",
+     "minimo": 1292.46,
+     "conting": 524.22,
+     "edr": 10.33,
+     "desc": "4° Livello: impiegati esecutivi con competenze specifiche. Addetti vendita qualificati, cassieri senior, impiegati d'ufficio con autonomia, operatori di cassa con responsabilità."
+    },
+    {
+     "key": "5",
+     "label": "5° Livello",
+     "minimo": 1167.69,
+     "conting": 521.94,
+     "edr": 10.33,
+     "desc": "5° Livello: impiegati esecutivi con mansioni standardizzate. Addetti vendita, commessi, operatori di cassa, addetti magazzino di negozio, segreterie di base."
+    },
+    {
+     "key": "6",
+     "label": "6° Livello",
+     "minimo": 1048.33,
+     "conting": 519.76,
+     "edr": 10.33,
+     "desc": "6° Livello: lavoratori con mansioni di esecuzione semplice. Addetti alle pulizie di punto vendita, factotum, ausiliari di negozio, addetti scaffalatura."
+    },
+    {
+     "key": "7",
+     "label": "7° Livello",
+     "minimo": 897.53,
+     "conting": 517.51,
+     "edr": 10.33,
+     "elem_agg": 5.16,
+     "desc": "7° Livello: lavoratori in fase di prima occupazione o con mansioni elementari. Prima esperienza lavorativa nel settore commercio/distribuzione, attività non qualificate."
+    },
+    {
+     "key": "A",
+     "label": "Apprendista",
+     "minimo": 800,
+     "conting": 515,
+     "edr": 10.33,
+     "desc": "Apprendista: contratto di apprendistato professionalizzante nel settore commercio. Percorso formativo con progressione salariale, durata massima 3 anni."
+    }
+   ],
+   "tredicesima": true,
+   "quattordicesima": true
+  },
+  "metalmeccanici": {
+   "nome": "Metalmeccanici Industria (Federmeccanica-Assistal)",
+   "dataVigor": "01/06/2026",
+   "scadenza": "30/06/2028",
+   "prossima": "Prossima tranche minimi: 01/06/2027 (poi 01/06/2028). Elemento perequativo 485 € una tantum (giugno 2026) solo per aziende senza contrattazione aziendale e senza superminimo: non incluso.",
+   "prossimaData": "01/06/2027",
+   "verificato": "20/12/2026",
+   "fonteUrl": [
+    [
+     "Minimi dal 01/06/2026 (Dottrinalavoro)",
+     "https://www.dottrinalavoro.it/notizie-c/ccnl-metalmeccanica-industria-nuovi-minimi-tabellari-giugno-2026"
+    ],
+    [
+     "Scheda CCNL (ilccnl.it)",
+     "https://ilccnl.it/contratto/ccnl/metalmeccanica---industria"
+    ]
+   ],
+   "funzioneQuadro": 0,
+   "fonte": "Rinnovo CCNL 22/11/2025 (Federmeccanica-Assistal / FIM-CISL, FIOM-CGIL, UILM-UIL) – minimi dal 01/06/2026; contingenza e terzo elemento a zero (assorbiti nei minimi). 13 mensilità. Indennità Quadro (A1): importo non verificato.",
+   "livelli": [
+    {
+     "key": "A1",
+     "label": "A1 – Alta Professionalità",
+     "minimo": 2907.01,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "A1: massima categoria. Quadri e tecnici di altissima specializzazione con autonomia gestionale e decisionale completa. Responsabili di grandi funzioni aziendali (R&D, produzione, qualità), project manager senior, ingegneri capo. Coordina risorse umane, budget e strategie industriali."
+    },
+    {
+     "key": "B3",
+     "label": "B3 – Specialista Senior",
+     "minimo": 2838.99,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "B3: specialista di alto livello con esperienza consolidata. Tecnici con funzioni progettuali o di supervisione complessa, capi reparto senior, responsabili di laboratorio. Gestione autonoma di progetti, supervisione di team tecnici."
+    },
+    {
+     "key": "B2",
+     "label": "B2 – Specialista",
+     "minimo": 2542.98,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "B2: impiegato o tecnico con alta specializzazione tecnica/amministrativa. Progettisti, programmatori CNC, analisti di qualità senior, impiegati contabili/commerciali di concetto. Autonomia nell'esecuzione e possibile coordinamento di colleghi."
+    },
+    {
+     "key": "B1",
+     "label": "B1 – Tecnico Qualificato",
+     "minimo": 2370.33,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "B1: capo turno, capo linea, tecnico qualificato con responsabilità operative. Controllo della produzione, pianificazione turni, interfaccia con uffici tecnici. Guida operatori di livello inferiore."
+    },
+    {
+     "key": "C3",
+     "label": "C3 – Operaio/Impiegato Alta Qualificazione (ex 5°)",
+     "minimo": 2211.43,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "C3: livello di riferimento CCNL (ex 5° livello). Operai e impiegati con alta qualificazione. Include: operatori su macchine CN complesse, saldatori certificati, manutentori polivalenti, impiegati tecnico-commerciali. Elevata autonomia operativa."
+    },
+    {
+     "key": "C2",
+     "label": "C2 – Operaio Specializzato Senior",
+     "minimo": 2064.88,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "C2: operaio specializzato con esperienza. Conduce impianti complessi, esegue lavorazioni di precisione, manutenzione preventiva/correttiva. Impiegati esecutivi qualificati in ambito tecnico-amministrativo."
+    },
+    {
+     "key": "C1",
+     "label": "C1 – Operaio Specializzato",
+     "minimo": 2022.12,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "C1: operaio qualificato con specializzazione in una o più lavorazioni meccaniche. Tornitura, fresatura, controllo qualità, assemblaggio complesso. Segue istruzioni operative con discreta autonomia tecnica."
+    },
+    {
+     "key": "D2",
+     "label": "D2 – Operaio Qualificato",
+     "minimo": 1979.37,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "D2: operaio con qualifica di base in lavorazioni meccaniche standardizzate. Assemblaggio, controllo visivo, movimentazione materiali con attrezzature. Opera seguendo procedure definite con supervisione periodica."
+    },
+    {
+     "key": "D1",
+     "label": "D1 – Operaio Comune",
+     "minimo": 1784.94,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "D1: mansioni operative non specializzate o in fase di prima qualificazione. Operazioni elementari di supporto alla produzione, pulizia impianti, carico/scarico materiali. Prima occupazione nel settore metalmeccanico."
+    }
+   ],
+   "tredicesima": true,
+   "quattordicesima": false
+  },
+  "studi": {
+   "nome": "Studi Professionali (Confprofessioni)",
+   "dataVigor": "01/12/2026",
+   "prossima": "Ipotesi di rinnovo firmata il 04/12/2026 (validità 31/12/2026–31/12/2029, +201 € al 3° livello in 4 tranche da marzo 2027): importi per livello non ancora pubblicati, non inclusi. In « Contingenza » è riportato l'elemento nazionale (livelli 1, 2, 3S).",
+   "prossimaData": "01/03/2027",
+   "verificato": "20/12/2026",
+   "fonteUrl": [
+    [
+     "Tabelle Studi professionali (lexplain)",
+     "https://www.lexplain.it/tabelle-retributive-ccnl-studi-professionali-2024-2026/"
+    ],
+    [
+     "Livelli e mansioni (leggeinchiaro)",
+     "https://leggeinchiaro.it/ccnl-studi-professionali-livelli-qualifiche-mansioni/"
+    ]
+   ],
+   "funzioneQuadro": 0,
+   "scadenza": "31/12/2026",
+   "fonte": "Rinnovo CCNL 16/02/2024 (Confprofessioni / FILCAMS-CGIL, FISASCAT-CISL, UILTuCS) – ultima tranche minimi dal 01/12/2026 (fonti secondarie). 14 mensilità.",
+   "livelli": [
+    {
+     "key": "Q",
+     "label": "Quadro",
+     "minimo": 2436.76,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "Quadro: professionista o dirigente di elevata qualificazione in studi legali, notarili, commercialisti, medici, tecnici. Coordina team professionali, gestisce clienti strategici, responsabile di dipartimento. Autonomia gestionale completa."
+    },
+    {
+     "key": "1",
+     "label": "1° Livello",
+     "minimo": 2156.37,
+     "conting": 42.35,
+     "edr": 10.33,
+     "desc": "1° Livello: collaboratore con alta specializzazione. Praticanti avanzati, revisori contabili, assistenti di studio senior, consulenti del lavoro collaboratori. Gestione autonoma di pratiche complesse, interfaccia con clienti."
+    },
+    {
+     "key": "2",
+     "label": "2° Livello",
+     "minimo": 1878.26,
+     "conting": 102.53,
+     "edr": 10.33,
+     "desc": "2° Livello: impiegato/collaboratore con specializzazione tecnica. Segretari di studio con esperienza, contabili, assistenti di studio qualificati, operatori CAD/BIM per studi tecnici. Discreta autonomia operativa."
+    },
+    {
+     "key": "3S",
+     "label": "3° Livello Super",
+     "minimo": 1742.2,
+     "conting": 110.4,
+     "edr": 10.33,
+     "desc": "3° Livello Super: impiegato con buona esperienza nel settore. Addetti alla segreteria qualificata, operatori di back office, assistenti contabili con esperienza consolidata negli studi professionali."
+    },
+    {
+     "key": "3",
+     "label": "3° Livello",
+     "minimo": 1726.37,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "3° Livello: impiegato di concetto con mansioni specifiche. Addetti alla segreteria, operatori amministrativi, archivisti, receptionist di studio. Autonomia nell'esecuzione di compiti ordinari con possibile supervisione."
+    },
+    {
+     "key": "4S",
+     "label": "4° Livello Super",
+     "minimo": 1674.1,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "4° Livello Super: impiegato esecutivo con esperienza nel ruolo. Segretarie di studio, addetti alle pratiche burocratiche, operatori amministrativi con qualifica specifica."
+    },
+    {
+     "key": "4",
+     "label": "4° Livello",
+     "minimo": 1614.12,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "4° Livello: impiegato esecutivo con mansioni standardizzate. Addetti alla reception, operatori di copia/protocollo, archivisti di base. Opera con istruzioni precise e supervisione."
+    },
+    {
+     "key": "5",
+     "label": "5° Livello",
+     "minimo": 1502.19,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "5° Livello: mansioni ausiliarie e di supporto. Fattorini, addetti alle pulizie dello studio, personale di servizio. Prima occupazione o mansioni elementari nel contesto professionale."
+    }
+   ],
+   "tredicesima": true,
+   "quattordicesima": true
+  },
+  "turismo": {
+   "nome": "Turismo – Alberghi e aziende ricettive (Federalberghi-Confcommercio)",
+   "dataVigor": "01/05/2026",
+   "prossima": "Prossima tranche minimi: 01/04/2027 (poi 01/11/2027). Il minimo è già conglobato (contingenza inclusa). Per ristoranti/bar vedi il CCNL «Pubblici Esercizi».",
+   "prossimaData": "01/04/2027",
+   "verificato": "20/12/2026",
+   "fonteUrl": [
+    [
+     "Tabelle Turismo/Alberghi (leggeinchiaro)",
+     "https://leggeinchiaro.it/ccnl-turismo-pubblici-esercizi-tabelle-retributive/"
+    ],
+    [
+     "Tabelle (ilccnl.it)",
+     "https://ilccnl.it/ccnl/turismo-confcommercio---aziende-alberghiere/turismo-confcommercio---aziende-alberghiere/tabelleretributive"
+    ]
+   ],
+   "funzioneQuadro": 0,
+   "funzioni": {
+    "QA": 75,
+    "QB": 70
+   },
+   "scadenza": "31/12/2027",
+   "fonte": "Rinnovo CCNL Turismo Alberghi 05/07/2024 (Federalberghi, Faita / FILCAMS-CGIL, FISASCAT-CISL, UILTuCS), vigenza fino al 31/12/2027 – minimi dal 01/05/2026 (fonti secondarie). 14 mensilità. Indennità Quadri (≈75/70 €, fonte singola): non inclusa.",
+   "livelli": [
+    {
+     "key": "QA",
+     "label": "Quadro A",
+     "minimo": 2416.82,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "Quadro A: massima figura apicale. Direttori d'albergo di grande struttura, direttori F&B di catene, responsabili di divisione. Autonomia gestionale totale, coordinamento di reparti e budget. Funzione direttiva riconosciuta nel contratto."
+    },
+    {
+     "key": "QB",
+     "label": "Quadro B",
+     "minimo": 2237.53,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "Quadro B: figure direttive con responsabilità settoriale. Responsabili di reparto in strutture medio-grandi, food & beverage manager, executive chef, responsabili ricevimento di lusso."
+    },
+    {
+     "key": "1",
+     "label": "1° Livello",
+     "minimo": 2084.71,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "1° Livello: personale con alta qualificazione ed esperienza. Maître, chef de cuisine, sommelier senior, direttore di piccola struttura, responsabile booking. Coordinamento operativo di figure di livello inferiore."
+    },
+    {
+     "key": "2",
+     "label": "2° Livello",
+     "minimo": 1905.4,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "2° Livello: personale qualificato con specializzazione. Chef de partie, receptionist senior, barman qualificato, cameriere di sala con esperienza, addetti alle prenotazioni. Autonomia nell'esecuzione con responsabilità operativa."
+    },
+    {
+     "key": "3",
+     "label": "3° Livello",
+     "minimo": 1797.04,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "3° Livello: personale con buona qualificazione operativa. Cuoco, cameriere qualificato, addetto al ricevimento, barista qualificato, addetto housekeeping senior. Svolgono mansioni specifiche con discreta autonomia."
+    },
+    {
+     "key": "4",
+     "label": "4° Livello",
+     "minimo": 1695.69,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "4° Livello: personale esecutivo qualificato. Addetto ai piani, cuoco di preparazioni semplici, cameriere ai piani, addetto alla sala standard. Prima qualificazione nel settore con mansioni operative definite."
+    },
+    {
+     "key": "5",
+     "label": "5° Livello",
+     "minimo": 1590.27,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "5° Livello: personale con qualifica di base. Lavapiatti con mansioni accessorie, aiuto cuoco, ausiliario di sala, addetto alle pulizie interne. Mansioni semplici con supervisione diretta."
+    },
+    {
+     "key": "6S",
+     "label": "6° Livello Super",
+     "minimo": 1529.13,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "6° Livello Super: personale con mansioni elementari con piccola esperienza. Portabagagli, parcheggiatori, operatori di sala in supporto. Primo inserimento nel settore con minima autonomia."
+    },
+    {
+     "key": "6",
+     "label": "6° Livello",
+     "minimo": 1507.45,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "6° Livello: mansioni di supporto e ausiliarie. Pulizie generali, magazziniere semplice, portiere di notte senza qualifica. Operano con istruzioni precise e supervisione costante."
+    },
+    {
+     "key": "7",
+     "label": "7° Livello",
+     "minimo": 1412.6,
+     "conting": 0,
+     "edr": 10.33,
+     "desc": "7° Livello: prima occupazione, mansioni elementari non qualificate. Personale senza esperienza nel settore, stagisti in conversione, lavoratori in inserimento. Il livello più basso del contratto."
+    }
+   ],
+   "tredicesima": true,
+   "quattordicesima": true
+  },
+  "pubesercizi": {
+   "nome": "Turismo – Pubblici Esercizi e Ristorazione (FIPE-Confcommercio)",
+   "dataVigor": "01/06/2026",
+   "scadenza": "31/12/2027",
+   "prossima": "Prossime tranche: 01/06/2027 e 01/12/2027. Il minimo include già la contingenza (non va sommata).",
+   "prossimaData": "01/06/2027",
+   "verificato": "20/12/2026",
+   "fonteUrl": [
+    [
+     "Pubblici Esercizi tabelle 2026 (leggeinchiaro)",
+     "https://leggeinchiaro.it/ccnl-pubblici-esercizi-tabelle-retributive-2026/"
+    ],
+    [
+     "Tabelle (ilccnl.it)",
+     "https://ilccnl.it/ccnl/pubblici-esercizi-e-ristorazione-collettiva---confcommercio/turismo-confcommercio---pubblici-esercizi/tabelleretributive"
+    ]
+   ],
+   "fonte": "CCNL Pubblici Esercizi, Ristorazione e Turismo (FIPE-Confcommercio con Legacoop, Confcooperative, AGCI / FILCAMS-CGIL, FISASCAT-CISL, UILTuCS), rinnovo 2024, vigenza fino al 31/12/2027 – minimi dal 01/06/2026 (fonti secondarie). 14 mensilità. Declaratorie ufficiali non verificate: livelli indicati senza esempi di mansioni.",
+   "funzioneQuadro": 0,
+   "funzioni": {
+    "QA": 75,
+    "QB": 70
+   },
+   "livelli": [
+    {
+     "key": "QA",
+     "label": "Quadro A",
+     "minimo": 2462.96,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Quadro A: mansioni secondo la declaratoria del CCNL Pubblici Esercizi (testo ufficiale non verificato dall'app)."
+    },
+    {
+     "key": "QB",
+     "label": "Quadro B",
+     "minimo": 2271.62,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Quadro B: mansioni secondo la declaratoria del CCNL Pubblici Esercizi (testo ufficiale non verificato dall'app)."
+    },
+    {
+     "key": "1",
+     "label": "1° Livello",
+     "minimo": 2107.66,
+     "conting": 0,
+     "edr": 0,
+     "desc": "1° Livello: mansioni secondo la declaratoria del CCNL Pubblici Esercizi (testo ufficiale non verificato dall'app)."
+    },
+    {
+     "key": "2",
+     "label": "2° Livello",
+     "minimo": 1916.32,
+     "conting": 0,
+     "edr": 0,
+     "desc": "2° Livello: mansioni secondo la declaratoria del CCNL Pubblici Esercizi (testo ufficiale non verificato dall'app)."
+    },
+    {
+     "key": "3",
+     "label": "3° Livello",
+     "minimo": 1800.74,
+     "conting": 0,
+     "edr": 0,
+     "desc": "3° Livello: mansioni secondo la declaratoria del CCNL Pubblici Esercizi (testo ufficiale non verificato dall'app)."
+    },
+    {
+     "key": "4",
+     "label": "4° Livello",
+     "minimo": 1692.69,
+     "conting": 0,
+     "edr": 0,
+     "desc": "4° Livello: mansioni secondo la declaratoria del CCNL Pubblici Esercizi (testo ufficiale non verificato dall'app)."
+    },
+    {
+     "key": "5",
+     "label": "5° Livello",
+     "minimo": 1580.08,
+     "conting": 0,
+     "edr": 0,
+     "desc": "5° Livello: mansioni secondo la declaratoria del CCNL Pubblici Esercizi (testo ufficiale non verificato dall'app)."
+    },
+    {
+     "key": "6S",
+     "label": "6° Livello Super",
+     "minimo": 1514.82,
+     "conting": 0,
+     "edr": 0,
+     "desc": "6° Livello Super: mansioni secondo la declaratoria del CCNL Pubblici Esercizi (testo ufficiale non verificato dall'app)."
+    },
+    {
+     "key": "6",
+     "label": "6° Livello",
+     "minimo": 1491.58,
+     "conting": 0,
+     "edr": 0,
+     "desc": "6° Livello: mansioni secondo la declaratoria del CCNL Pubblici Esercizi (testo ufficiale non verificato dall'app)."
+    },
+    {
+     "key": "7",
+     "label": "7° Livello",
+     "minimo": 1390.2,
+     "conting": 0,
+     "edr": 0,
+     "desc": "7° Livello: mansioni secondo la declaratoria del CCNL Pubblici Esercizi (testo ufficiale non verificato dall'app)."
+    }
+   ],
+   "tredicesima": true,
+   "quattordicesima": true
+  },
+  "edilizia": {
+   "nome": "Edilizia Industria (ANCE)",
+   "dataVigor": "01/03/2026",
+   "scadenza": "30/06/2028",
+   "prossima": "Prossima tranche minimi: 01/03/2027. Impiegati: minimo mensile; operai: paga oraria × 173 ore (esclusi indennità territoriale, EVR, premio di produzione e accantonamenti Cassa Edile).",
+   "prossimaData": "01/03/2027",
+   "verificato": "20/12/2026",
+   "fonteUrl": [
+    [
+     "Tabelle retributive edilizia industria (leggeinchiaro)",
+     "https://leggeinchiaro.it/ccnl-edilizia-industria-tabelle-retributive/"
+    ],
+    [
+     "Scheda CCNL (ilccnl.it)",
+     "https://ilccnl.it/contratto/ccnl/edilizia---industria"
+    ]
+   ],
+   "fonte": "Rinnovo CCNL 21/02/2025 (ANCE, ANCPL, Cooperative / FENEAL-UIL, FILCA-CISL, FILLEA-CGIL), testo unico 25/03/2026; minimi dal 01/03/2026 (da fonti secondarie). Impiegati 7 livelli mensili (paga base + ex contingenza + EDR); operai 4 livelli a paga oraria (13ª per gli impiegati; gratifica natalizia e ferie degli operai via Cassa Edile).",
+   "funzioneQuadro": 0,
+   "funzioni": {
+    "IQ": 140
+   },
+   "livelli": [
+    {
+     "key": "IQ",
+     "label": "Quadro (7° livello + indennità di funzione)",
+     "minimo": 2234.71,
+     "conting": 533.82,
+     "edr": 10.33,
+     "desc": "Quadri: direttivi su unità di particolare importanza. Oltre al 7° livello percepiscono l’indennità di funzione di 140 €/mese."
+    },
+    {
+     "key": "I7",
+     "label": "7° Impiegato (1ª cat. super)",
+     "minimo": 2234.71,
+     "conting": 533.82,
+     "edr": 10.33,
+     "desc": "Impiegati di 1ª categoria super: direttivi su unità di particolare importanza."
+    },
+    {
+     "key": "I6",
+     "label": "6° Impiegato",
+     "minimo": 2011.23,
+     "conting": 529.63,
+     "edr": 10.33,
+     "desc": "Impiegati di concetto con funzioni direttive e autonomia di iniziativa."
+    },
+    {
+     "key": "I5",
+     "label": "5° Impiegato",
+     "minimo": 1676.02,
+     "conting": 523.35,
+     "edr": 10.33,
+     "desc": "Impiegati di concetto."
+    },
+    {
+     "key": "I4",
+     "label": "4° Impiegato",
+     "minimo": 1564.31,
+     "conting": 521.25,
+     "edr": 10.33,
+     "desc": "Assistenti tecnici di cantiere, programmatori, disegnatori CAD."
+    },
+    {
+     "key": "I3",
+     "label": "3° Impiegato",
+     "minimo": 1452.56,
+     "conting": 519.16,
+     "edr": 10.33,
+     "desc": "Impiegati tecnici e amministrativi esecutivi (computi, paghe)."
+    },
+    {
+     "key": "I2",
+     "label": "2° Impiegato",
+     "minimo": 1307.31,
+     "conting": 516.43,
+     "edr": 10.33,
+     "desc": "Impiegati d'ordine con mansioni esecutive."
+    },
+    {
+     "key": "I1",
+     "label": "1° Impiegato",
+     "minimo": 1117.36,
+     "conting": 512.87,
+     "edr": 10.33,
+     "desc": "Primo impiego: centralinisti, inserimento dati, meno di 2 anni nel ruolo."
+    },
+    {
+     "key": "O4",
+     "label": "IV livello operaio (paga oraria × 173 h)",
+     "minimo": 1563.92,
+     "conting": 520.73,
+     "edr": 0,
+     "desc": "Operai di IV livello: profili elencati dal contratto, alta specializzazione e autonomia."
+    },
+    {
+     "key": "O3",
+     "label": "3° Operaio specializzato (paga oraria × 173 h)",
+     "minimo": 1453.2,
+     "conting": 519,
+     "edr": 0,
+     "desc": "Lavori particolari che richiedono speciale competenza pratica."
+    },
+    {
+     "key": "O2",
+     "label": "2° Operaio qualificato (paga oraria × 173 h)",
+     "minimo": 1307.88,
+     "conting": 517.27,
+     "edr": 0,
+     "desc": "Lavori che richiedono una specifica normale capacità."
+    },
+    {
+     "key": "O1",
+     "label": "1° Operaio comune (paga oraria × 173 h)",
+     "minimo": 1117.58,
+     "conting": 512.08,
+     "edr": 0,
+     "desc": "Lavori in cui prevale lo sforzo fisico con attribuzioni semplici."
+    }
+   ],
+   "tredicesima": true,
+   "quattordicesima": false
+  },
+  "chimici": {
+   "nome": "Chimici / Farmaceutici Industria (Federchimica-Farmindustria)",
+   "dataVigor": "01/07/2026",
+   "scadenza": "30/06/2028",
+   "prossima": "Prossima tranche: 01/07/2027 (+ EDR dal 2027), poi 01/06/2028. I valori sono il TEM (minimo + indennità di posizione organizzativa).",
+   "prossimaData": "01/07/2027",
+   "verificato": "20/12/2026",
+   "fonteUrl": [
+    [
+     "Tabelle TEM 2026 (leggeinchiaro)",
+     "https://leggeinchiaro.it/ccnl-chimici-industria-tabelle-retributive-2026/"
+    ],
+    [
+     "Incrementi da luglio 2026 (Assolombarda)",
+     "https://www.assolombarda.it/servizi/assistenza-sindacale/informazioni/ccnl-chimico-farmaceutico-15-04-2025-incrementi-del-trattamento-economico-minimo-da-luglio-2026"
+    ]
+   ],
+   "fonte": "CCNL Chimico-Farmaceutico industria, ipotesi di accordo 15/04/2025 (Federchimica-Farmindustria / sindacati di categoria), vigenza 01/07/2025–30/06/2028. TEM in vigore dal 01/07/2026 (tabelle da fonte secondaria, non verificate sul testo ufficiale). 13 mensilità. Indennità Quadro (A1-A3): non verificata.",
+   "funzioneQuadro": 0,
+   "livelli": [
+    {
+     "key": "A1",
+     "label": "A1 – Quadro – responsabile qualità",
+     "minimo": 3338.48,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Quadro – responsabile qualità. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "A2",
+     "label": "A2 – Quadro – responsabile controllo qualità",
+     "minimo": 3071.59,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Quadro – responsabile controllo qualità. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "A3",
+     "label": "A3 – Quadro – responsabile area applicativa",
+     "minimo": 3003.22,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Quadro – responsabile area applicativa. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "B1",
+     "label": "B1 – Impiegato – responsabile protezione ambiente e sicurezza",
+     "minimo": 2854.98,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Impiegato – responsabile protezione ambiente e sicurezza. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "B2",
+     "label": "B2 – Impiegato – responsabile settore amministrativo",
+     "minimo": 2749.61,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Impiegato – responsabile settore amministrativo. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "C1",
+     "label": "C1 – Impiegato – coordinatore di ufficio amministrativo",
+     "minimo": 2597.65,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Impiegato – coordinatore di ufficio amministrativo. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "C2",
+     "label": "C2 – Impiegato – assistente di laboratorio controllo",
+     "minimo": 2498.86,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Impiegato – assistente di laboratorio controllo. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "D1",
+     "label": "D1 – Impiegato contabile/intermedio; operaio operatore di manutenzione",
+     "minimo": 2420.26,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Impiegato contabile/intermedio; operaio operatore di manutenzione. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "D2",
+     "label": "D2 – Impiegato addetto ai collaudi",
+     "minimo": 2311.77,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Impiegato addetto ai collaudi. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "D3",
+     "label": "D3 – Impiegato contabile; operaio addetto alla qualità",
+     "minimo": 2250.76,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Impiegato contabile; operaio addetto alla qualità. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "E1",
+     "label": "E1 – Impiegato operatore di sala macchine; operaio pompiere",
+     "minimo": 2139.28,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Impiegato operatore di sala macchine; operaio pompiere. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "E2",
+     "label": "E2 – Impiegato di segreteria; operaio del controllo qualità",
+     "minimo": 2026.14,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Impiegato di segreteria; operaio del controllo qualità. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "E3",
+     "label": "E3 – Impiegato archivista; operaio magazziniere",
+     "minimo": 1954.29,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Impiegato archivista; operaio magazziniere. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "E4",
+     "label": "E4 – Operaio campionatore",
+     "minimo": 1905.04,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Operaio campionatore. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    },
+    {
+     "key": "F",
+     "label": "F – Operaio addetto a carico e scarico",
+     "minimo": 1821.46,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Operaio addetto a carico e scarico. Esempio di qualifica indicativo: l'inquadramento dipende dalle mansioni effettivamente svolte. Il valore è il TEM (minimo + indennità di posizione organizzativa)."
+    }
+   ],
+   "tredicesima": true,
+   "quattordicesima": false
+  },
+  "coopsociali": {
+   "nome": "Cooperative Sociali (Legacoop Sociali, Confcooperative Federsolidarietà, AGCI Solidarietà)",
+   "dataVigor": "01/10/2025",
+   "scadenza": "31/12/2025",
+   "prossima": "⚠️ CCNL scaduto il 31/12/2025 e in ultrattività: piattaforma 2026-2028 presentata, trattativa avviata a marzo 2026, nessun accordo firmato né nuovi importi trovati. Verificare il rinnovo.",
+   "verificato": "20/12/2026",
+   "fonteUrl": [
+    [
+     "Tabelle retributive (leggeinchiaro)",
+     "https://leggeinchiaro.it/ccnl-cooperative-sociali-tabelle-retributive/"
+    ],
+    [
+     "Tabelle 2024-2025 (lexplain)",
+     "https://www.lexplain.it/tabelle-retributive-ccnl-cooperative-sociali-2024-2025-e-anni-precedenti/"
+    ],
+    [
+     "Guida CCNL (dipendenti.it)",
+     "https://www.dipendenti.it/guida/ccnl-cooperative-sociali"
+    ]
+   ],
+   "fonte": "CCNL Cooperative Sociali (CNEL T151), rinnovo 26/01/2024, vigenza 01/01/2023–31/12/2025 e ultrattività; minimi conglobati dalla terza tranche del 01/10/2025 (fonti secondarie, non il testo ufficiale). 13 mensilità + quattordicesima pari al 50% di una mensilità (dal 2025).",
+   "mensilita": 13.5,
+   "funzioni": {
+    "E2": 77.47,
+    "F1": 154.94,
+    "F2": 232.41
+   },
+   "livelli": [
+    {
+     "key": "F2",
+     "label": "F2 – Coordinatore / direttore di servizio",
+     "minimo": 2504.1,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello F2: coordinatore o direttore di servizio. Indennità di funzione 232,41 €/mese."
+    },
+    {
+     "key": "F1",
+     "label": "F1 – Responsabile di area",
+     "minimo": 2192.55,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello F1: responsabile di area, psicologo con 5 anni nel settore. Indennità di funzione 154,94 €/mese."
+    },
+    {
+     "key": "E2",
+     "label": "E2 – Coordinatore di unità operativa",
+     "minimo": 1985.39,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello E2: coordinatore di unità operativa. Indennità di funzione 77,47 €/mese."
+    },
+    {
+     "key": "E1",
+     "label": "E1 – Educatore coordinatore",
+     "minimo": 1839.16,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello E1: coordinatore di servizi semplici, educatore coordinatore."
+    },
+    {
+     "key": "D3",
+     "label": "D3 – Coordinatore di servizi semplici",
+     "minimo": 1839.16,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello D3: coordinatore di servizi semplici, educatore coordinatore."
+    },
+    {
+     "key": "D2",
+     "label": "D2 – Educatore professionale / assistente sociale",
+     "minimo": 1727.83,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello D2: educatore professionale, assistente sociale."
+    },
+    {
+     "key": "D1",
+     "label": "D1 – Animatore / educatore senza titolo",
+     "minimo": 1637.56,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello D1: animatore con qualifica, educatore senza titolo, infermiere generico. Dal 01/01/2026 gli educatori dei servizi per la prima infanzia e socio-pedagogici passano da D1 a D2."
+    },
+    {
+     "key": "C3",
+     "label": "C3 – Animatore / educatore senza titolo",
+     "minimo": 1637.56,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello C3: animatore con qualifica, educatore senza titolo, infermiere generico."
+    },
+    {
+     "key": "C2",
+     "label": "C2 – Operatore socio-sanitario (OSS)",
+     "minimo": 1591.06,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello C2: operatore socio-sanitario (OSS)."
+    },
+    {
+     "key": "C1",
+     "label": "C1 – Assistente alla cura formato",
+     "minimo": 1545.21,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello C1: assistente alla cura formato."
+    },
+    {
+     "key": "B1",
+     "label": "B1 – Ausiliario qualificato",
+     "minimo": 1436.78,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello B1: ausiliario qualificato."
+    },
+    {
+     "key": "A2",
+     "label": "A2 – Ausiliario / servizi generali",
+     "minimo": 1372.53,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello A2: ausiliari e servizi generali."
+    },
+    {
+     "key": "A1",
+     "label": "A1 – Ausiliario / servizi generali",
+     "minimo": 1359.88,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello A1: ausiliari e servizi generali."
+    }
+   ],
+   "tredicesima": true,
+   "quattordicesima": true
+  },
+  "coopdistribuzione": {
+   "nome": "Distribuzione Cooperativa – Cooperative di consumo",
+   "dataVigor": "01/11/2026",
+   "scadenza": "31/03/2027",
+   "prossima": "Prossima tranche: 01/03/2027. Contratto in scadenza il 31/03/2027: verificare il rinnovo. Il minimo include contingenza e terzo elemento.",
+   "prossimaData": "01/03/2027",
+   "verificato": "20/12/2026",
+   "fonteUrl": [
+    [
+     "Tabelle retributive (leggeinchiaro)",
+     "https://leggeinchiaro.it/ccnl-cooperative-consumo-distribuzione-tabelle-retributive/"
+    ],
+    [
+     "Livelli e mansioni (leggeinchiaro)",
+     "https://leggeinchiaro.it/ccnl-cooperative-consumo-distribuzione-livelli-qualifiche-mansioni/"
+    ],
+    [
+     "Scheda CCNL (ilccnl.it)",
+     "https://ilccnl.it/contratto/ccnl/cooperative-di-consumo"
+    ]
+   ],
+   "fonte": "CCNL Distribuzione Cooperativa, rinnovo 29/03/2024 (Confcooperative Consumo e Utenza, AGCI Agrital / Filcams-CGIL, Fisascat-CISL, Uiltucs-UIL), vigenza 01/04/2023–31/03/2027; minimi dal 01/11/2026 (fonti secondarie; 14 mensilità da confermare sul testo). Indennità Quadri 250,76 €/mese (215,76 € se assorbita).",
+   "funzioneQuadro": 250.76,
+   "livelli": [
+    {
+     "key": "Q",
+     "label": "Quadro (par. 255)",
+     "minimo": 2796.45,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Quadro: funzioni direttive (L. 190/1985)."
+    },
+    {
+     "key": "1",
+     "label": "1° Livello (par. 232)",
+     "minimo": 2590.35,
+     "conting": 0,
+     "edr": 0,
+     "desc": "1° Livello: responsabile di grande unità di vendita, capo settore o capo reparto ipermercato."
+    },
+    {
+     "key": "2",
+     "label": "2° Livello (par. 202)",
+     "minimo": 2320.48,
+     "conting": 0,
+     "edr": 0,
+     "desc": "2° Livello: responsabile di negozio, capo reparto, ispettore alle vendite."
+    },
+    {
+     "key": "3S",
+     "label": "3° Livello Super (par. 180)",
+     "minimo": 2122.37,
+     "conting": 0,
+     "edr": 0,
+     "desc": "3° Super: coordinamento continuativo di più lavoratori oppure operai specializzati con tecnologie avanzate."
+    },
+    {
+     "key": "3",
+     "label": "3° Livello (par. 167)",
+     "minimo": 2005.9,
+     "conting": 0,
+     "edr": 0,
+     "desc": "3° Livello: mansioni di concetto o con conoscenze tecniche – magazziniere, gerente, impiegato amministrativo, ottico abilitato."
+    },
+    {
+     "key": "4S",
+     "label": "4° Livello Super (par. 155)",
+     "minimo": 1897.58,
+     "conting": 0,
+     "edr": 0,
+     "desc": "4° Super: coordinatori in modelli organizzativi concordati, cassa centrale di ipermercato."
+    },
+    {
+     "key": "4",
+     "label": "4° Livello (par. 144)",
+     "minimo": 1799.02,
+     "conting": 0,
+     "edr": 0,
+     "desc": "4° Livello: impiegato d’ordine, commesso, addetto a incasso, prezzatura, rifornimento e magazzino oltre 18 mesi."
+    },
+    {
+     "key": "5",
+     "label": "5° Livello (par. 130)",
+     "minimo": 1673.08,
+     "conting": 0,
+     "edr": 0,
+     "desc": "5° Livello: primo impiego, personale generico, guardiano, custode, portiere."
+    },
+    {
+     "key": "6",
+     "label": "6° Livello (par. 100)",
+     "minimo": 1403.28,
+     "conting": 0,
+     "edr": 0,
+     "desc": "6° Livello: operazioni semplici (es. pulizie)."
+    }
+   ],
+   "tredicesima": true,
+   "quattordicesima": true
+  },
+  "sanita": {
+   "nome": "Sanità Privata – Personale Non Medico (AIOP/ARIS)",
+   "dataVigor": "01/07/2020",
+   "scadenza": "",
+   "prossima": "⚠️ CCNL 2016-2018 scaduto il 31/12/2018 e applicato in ultrattività: nessun rinnovo firmato per il personale non medico al 19/12/2026. Non confondere con il contratto AIOP RSA 2026-2028 (altri sindacati).",
+   "verificato": "20/12/2026",
+   "fonteUrl": [
+    [
+     "Tabelle AIOP-ARIS personale non medico (lexplain)",
+     "https://www.lexplain.it/tabelle-retributive-ccnl-case-di-cura-aiop-e-aris-personale-non-medico/"
+    ],
+    [
+     "Livelli e declaratorie (sindacato.it)",
+     "https://www.sindacato.it/ccnl/sanita-privata-aiop-aris/livello-d"
+    ]
+   ],
+   "fonte": "CCNL Sanità Privata AIOP-ARIS personale non medico (ratifica 08/10/2020; AIOP, ARIS / FP-CGIL, CISL-FP, UIL-FPL). Tabelle in vigore dal 01/07/2020, ancora valide (fonti secondarie). 13 mensilità. Minimo e contingenza non separati nelle fonti: il valore è il totale tabellare.",
+   "funzioneQuadro": 0,
+   "livelli": [
+    {
+     "key": "E2",
+     "label": "E2 – Funzionario laureato non medico (senior)",
+     "minimo": 3554.39,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello E: funzionari laureati non medici con autonomia decisionale (direttore amministrativo, biologo, chimico, fisico, farmacista, psicologo, sociologo, pedagogista). I medici non rientrano in questo contratto."
+    },
+    {
+     "key": "E1",
+     "label": "E1 – Funzionario laureato non medico",
+     "minimo": 2936.33,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello E: funzionari laureati non medici con autonomia decisionale (biologo, chimico, fisico, farmacista, psicologo, sociologo, pedagogista)."
+    },
+    {
+     "key": "DS3",
+     "label": "DS3 – Coordinatore (caposala, coordinatore infermieristico)",
+     "minimo": 2345.38,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello DS: coordinatori – caposala, capo-ostetrica, direttore dei corsi, coordinatore infermieristico."
+    },
+    {
+     "key": "D3",
+     "label": "D3 – Professione sanitaria con laurea/titolo",
+     "minimo": 2147.12,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello D: professioni che richiedono laurea o titolo – infermiere, ostetrica, fisioterapista, tecnici sanitari di radiologia e laboratorio, logopedista, dietista, assistente sociale, educatore professionale, collaboratore amministrativo."
+    },
+    {
+     "key": "D1",
+     "label": "D1 – Professione sanitaria con laurea/titolo",
+     "minimo": 2022.94,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello D: professioni che richiedono laurea o titolo – infermiere, ostetrica, fisioterapista, tecnici sanitari, logopedista, dietista, assistente sociale, educatore professionale, collaboratore amministrativo."
+    },
+    {
+     "key": "C3",
+     "label": "C3 – Impiegato di concetto / tecnico",
+     "minimo": 1984.1,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello C: funzioni amministrative, contabili, tecniche o educative con autonomia e capacità tecniche elevate – impiegato di concetto, programmatore, puericultrice, autista di ambulanza dell’emergenza, cuoco diplomato. (L’inquadramento esatto degli OSS non è verificato sul testo ufficiale.)"
+    },
+    {
+     "key": "B3",
+     "label": "B3 – Operatore tecnico / impiegato d’ordine",
+     "minimo": 1697.76,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello B: lavoro con conoscenze di base, in autonomia nei limiti delle istruzioni – impiegato d’ordine, centralinista, cuoco, autista, OTA, manutentore."
+    },
+    {
+     "key": "A3",
+     "label": "A3 – Ausiliario / personale di supporto",
+     "minimo": 1566.67,
+     "conting": 0,
+     "edr": 0,
+     "desc": "Livello A: lavoro manuale o tecnico-manuale semplice, con istruzioni – addetto alle pulizie, operaio qualificato, ausiliario di cucina/guardaroba/lavanderia, addetto piscina."
+    }
+   ],
+   "tredicesima": true,
+   "quattordicesima": false
+  }
+ }
+}
