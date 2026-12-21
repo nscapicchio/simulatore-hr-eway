@@ -700,7 +700,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
     <h3>5. Tenere aggiornati contratti e variabili</h3>
     <ul>
       <li>Il pulsante <b>🔄 Controlla aggiornamenti contratti e variabili</b> (sotto il CCNL) mostra per ogni contratto la data di verifica, la scadenza, la prossima tranche e un avviso se è scattata o se la verifica è vecchia; indica anche l'anno dei parametri fiscali.</li>
-      <li>L'app <b>non legge i siti da sola</b>: quando compare un avviso, apri i link alle fonti oppure usa «Copia richiesta di verifica» e incollala a Claude per far ricontrollare importi e regole.</li>
+      <li>L'app <b>non legge i siti da sola</b>: quando compare un avviso, apri i link alle fonti per ricontrollare importi e regole.</li>
       <li>Puoi aggiungere un <b>CCNL personalizzato</b> (maschera o JSON) se il contratto non è presente.</li>
     </ul>
     <h3>6. Mappa</h3>
@@ -729,12 +729,11 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
     <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:12px;margin-bottom:14px">
       <div style="font-size:12px;font-weight:700;color:var(--primary);margin-bottom:6px;text-transform:uppercase;letter-spacing:.4px">⚡ Import automatico da JSON</div>
       <div style="font-size:11px;color:var(--muted);margin-bottom:8px">
-        Incolla il JSON del contratto (uno o più CCNL). Non ce l'hai? Clicca "Copia prompt per Claude", allega al prompt il PDF o il link del CCNL: ti restituirà il JSON pronto da incollare qui.
+        Incolla il JSON del contratto (uno o più CCNL). Il formato richiesto è quello dell’esempio nel riquadro.
       </div>
       <textarea id="m-json" rows="4" placeholder='{"nome":"CCNL ...","dataVigor":"01/01/2025","scadenza":"31/12/2027","quattordicesima":false,"livelli":[{"key":"1","label":"1° Livello","minimo":1500,"conting":532.54,"edr":10.33,"desc":"..."}]}' style="width:100%;font-family:monospace;font-size:11px;border:1px solid var(--border);border-radius:6px;padding:8px;resize:vertical"></textarea>
       <div style="display:flex;gap:8px;margin-top:8px">
         <button class="btn btn-primary btn-sm" onclick="importaCcnlJson()">📥 Importa da JSON</button>
-        <button class="btn btn-outline btn-sm" onclick="copiaPromptCcnl()">📋 Copia prompt per Claude</button>
       </div>
     </div>
     <div style="text-align:center;font-size:11px;color:var(--muted);margin-bottom:12px">— oppure inserimento manuale —</div>
@@ -2179,43 +2178,6 @@ function importaCcnlJson() {
   alert(`✅ Importat${importati.length > 1 ? 'i ' + importati.length + ' CCNL' : 'o 1 CCNL'} con successo (salvat${importati.length > 1 ? 'i' : 'o'} nel browser).`);
 }
 
-function copiaPromptCcnl() {
-  const prompt = `Estrai dal CCNL che ti allego (PDF o link) i dati per il mio simulatore HR e restituiscimi SOLO un blocco JSON con questo schema esatto, senza altro testo:
-
-{
-  "nome": "<nome completo del CCNL>",
-  "dataVigor": "<data entrata in vigore, formato GG/MM/AAAA>",
-  "scadenza": "<data scadenza, formato GG/MM/AAAA>",
-  "fonte": "<parti firmatarie e riferimento accordo di rinnovo>",
-  "tredicesima": true,
-  "quattordicesima": <true se il CCNL prevede la 14ª mensilità, altrimenti false>,
-  "livelli": [
-    {
-      "key": "<codice livello, es. 1, 3S, B2>",
-      "label": "<etichetta, es. 3° Livello Super>",
-      "minimo": <minimo tabellare/paga base mensile in euro, numero>,
-      "conting": <indennità di contingenza mensile in euro, 0 se conglobata nel minimo>,
-      "edr": <EDR mensile in euro, 10.33 se standard, 0 se conglobato>,
-      "desc": "<descrizione sintetica delle mansioni del livello secondo il CCNL>"
-    }
-  ]
-}
-
-Regole: usa i minimi tabellari VIGENTI alla data più recente prevista dall'accordo di rinnovo (indica nel campo fonte a quale decorrenza si riferiscono); includi TUTTI i livelli previsti dal contratto, dal più alto al più basso; numeri con il punto come separatore decimale, senza separatori delle migliaia.`;
-
-  const done = () => {
-    const btn = event.target;
-    const orig = btn.textContent;
-    btn.textContent = '✅ Copiato!';
-    setTimeout(() => { btn.textContent = orig; }, 2000);
-  };
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(prompt).then(done).catch(() => { window.prompt('Copia manualmente il prompt:', prompt); });
-  } else {
-    window.prompt('Copia manualmente il prompt:', prompt);
-  }
-}
-
 function salvaCcnlCustom() {
   const nome = document.getElementById('m-nome').value.trim();
   if (!nome) { alert('Inserisci il nome del CCNL.'); return; }
@@ -2293,32 +2255,17 @@ function apriAggiornamenti() {
   const anno = new Date().getFullYear();
   const fiscoAvviso = anno > FISCO.anno ? `<div class="agg-bad">⛔ I parametri fiscali sono del ${FISCO.anno}: siamo nel ${anno}, verificare le nuove regole IRPEF.</div>` : `<div class="agg-ok">✓ Parametri fiscali ${FISCO.anno} (verificati il ${FISCO.verificato})</div>`;
   document.getElementById('agg-body').innerHTML = `
-    <p style="font-size:12px;color:var(--muted);margin:6px 0 10px">Controllo del ${oggi}. L'app non può leggere i siti dei contratti da sola: confronta le date (verifica, tranche, scadenza) e ti porta alle fonti. Per un controllo vero usa «Copia richiesta di verifica» e incollala a Claude.</p>
+    <p style="font-size:12px;color:var(--muted);margin:6px 0 10px">Controllo del ${oggi}. L'app non può leggere i siti dei contratti da sola: confronta le date (verifica, tranche, scadenza) e ti porta alle fonti. Per un controllo, apri le fonti e confronta gli importi.</p>
     <h3 style="color:var(--primary);font-size:14px">Variabili fiscali e contributive</h3>
     ${fiscoAvviso}
     <p style="font-size:12px;margin:4px 0">${FISCO.nota}</p>
     <p style="font-size:11px">Fonti: ${FISCO.fonteUrl.map(f => `<a href="${f[1]}" target="_blank" rel="noopener">${f[0]}</a>`).join(' · ')}</p>
     <p style="font-size:11px;color:#b45309">Da verificare sul testo ufficiale: minimo della detrazione, massimale INPS 2026 e salto della detrazione a 15.000 €.</p>
     <h3 style="color:var(--primary);font-size:14px;margin-top:12px">Contratti</h3>
-    <div class="agg-wrap"><table class="agg-tab"><tr><th>CCNL</th><th>Ultima verifica</th><th>Scadenza</th><th>Prossima tranche</th><th>Stato</th><th>Fonti</th></tr>${righe}</table></div>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
-      <button class="btn btn-primary btn-sm" onclick="copiaRichiestaVerifica()">📋 Copia richiesta di verifica per Claude</button>
-      <span id="agg-copied" style="font-size:12px;color:#166534"></span>
-    </div>`;
+    <div class="agg-wrap"><table class="agg-tab"><tr><th>CCNL</th><th>Ultima verifica</th><th>Scadenza</th><th>Prossima tranche</th><th>Stato</th><th>Fonti</th></tr>${righe}</table></div>`;
   document.getElementById('agg-overlay').style.display = 'flex';
 }
 function chiudiAggiornamenti() { document.getElementById('agg-overlay').style.display = 'none'; }
-
-function copiaRichiestaVerifica() {
-  const lista = Object.values(CCNL_DATA).map(d => `- ${d.nome} (verificato: ${d.verificato || 'mai'}, tabelle dal ${d.dataVigor || '–'}, prossima tranche: ${d.prossimaData || 'n.d.'})`).join('\n');
-  const testo = `Verifica e aggiorna il simulatore HR (simulatore_hr.html) al ${new Date().toLocaleDateString('it-IT')}:\n`
-    + `1) per ciascun CCNL cerca fonti ufficiali o affidabili e controlla mensilità, minimi in vigore, nuove tranche, scadenza/rinnovi e descrizioni dei livelli;\n`
-    + `2) controlla le regole fiscali (IRPEF, detrazioni, cuneo fiscale, INPS dipendente, massimale) rispetto all'anno ${FISCO.anno} dell'app;\n`
-    + `3) correggi i dati, aggiorna le date di verifica e il registro novità.\n\nContratti presenti:\n${lista}`;
-  const fine = () => { document.getElementById('agg-copied').textContent = '✓ Copiato: incollalo in una conversazione con Claude'; };
-  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(testo).then(fine, () => prompt('Copia questo testo:', testo));
-  else prompt('Copia questo testo:', testo);
-}
 
 // ══════════════════════════════════════════════════
 // NAV
