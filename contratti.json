@@ -1,5 +1,5 @@
 {
- "versione": "21/12/2026",
+ "versione": "22/12/2026",
  "ccnl": {
   "multi": {
    "nome": "Multiservizi / Pulizie",
@@ -273,14 +273,6 @@
      "edr": 10.33,
      "elem_agg": 5.16,
      "desc": "7° Livello: lavoratori in fase di prima occupazione o con mansioni elementari. Prima esperienza lavorativa nel settore commercio/distribuzione, attività non qualificate."
-    },
-    {
-     "key": "A",
-     "label": "Apprendista",
-     "minimo": 800,
-     "conting": 515,
-     "edr": 10.33,
-     "desc": "Apprendista: contratto di apprendistato professionalizzante nel settore commercio. Percorso formativo con progressione salariale, durata massima 3 anni."
     }
    ],
    "tredicesima": true,
@@ -311,7 +303,7 @@
      "label": "A1 – Alta Professionalità",
      "minimo": 2907.01,
      "conting": 0,
-     "edr": 10.33,
+     "edr": 0,
      "desc": "A1: massima categoria. Quadri e tecnici di altissima specializzazione con autonomia gestionale e decisionale completa. Responsabili di grandi funzioni aziendali (R&D, produzione, qualità), project manager senior, ingegneri capo. Coordina risorse umane, budget e strategie industriali."
     },
     {
@@ -319,7 +311,7 @@
      "label": "B3 – Specialista Senior",
      "minimo": 2838.99,
      "conting": 0,
-     "edr": 10.33,
+     "edr": 0,
      "desc": "B3: specialista di alto livello con esperienza consolidata. Tecnici con funzioni progettuali o di supervisione complessa, capi reparto senior, responsabili di laboratorio. Gestione autonoma di progetti, supervisione di team tecnici."
     },
     {
@@ -327,7 +319,7 @@
      "label": "B2 – Specialista",
      "minimo": 2542.98,
      "conting": 0,
-     "edr": 10.33,
+     "edr": 0,
      "desc": "B2: impiegato o tecnico con alta specializzazione tecnica/amministrativa. Progettisti, programmatori CNC, analisti di qualità senior, impiegati contabili/commerciali di concetto. Autonomia nell'esecuzione e possibile coordinamento di colleghi."
     },
     {
@@ -335,7 +327,7 @@
      "label": "B1 – Tecnico Qualificato",
      "minimo": 2370.33,
      "conting": 0,
-     "edr": 10.33,
+     "edr": 0,
      "desc": "B1: capo turno, capo linea, tecnico qualificato con responsabilità operative. Controllo della produzione, pianificazione turni, interfaccia con uffici tecnici. Guida operatori di livello inferiore."
     },
     {
@@ -343,7 +335,7 @@
      "label": "C3 – Operaio/Impiegato Alta Qualificazione (ex 5°)",
      "minimo": 2211.43,
      "conting": 0,
-     "edr": 10.33,
+     "edr": 0,
      "desc": "C3: livello di riferimento CCNL (ex 5° livello). Operai e impiegati con alta qualificazione. Include: operatori su macchine CN complesse, saldatori certificati, manutentori polivalenti, impiegati tecnico-commerciali. Elevata autonomia operativa."
     },
     {
@@ -351,7 +343,7 @@
      "label": "C2 – Operaio Specializzato Senior",
      "minimo": 2064.88,
      "conting": 0,
-     "edr": 10.33,
+     "edr": 0,
      "desc": "C2: operaio specializzato con esperienza. Conduce impianti complessi, esegue lavorazioni di precisione, manutenzione preventiva/correttiva. Impiegati esecutivi qualificati in ambito tecnico-amministrativo."
     },
     {
@@ -359,7 +351,7 @@
      "label": "C1 – Operaio Specializzato",
      "minimo": 2022.12,
      "conting": 0,
-     "edr": 10.33,
+     "edr": 0,
      "desc": "C1: operaio qualificato con specializzazione in una o più lavorazioni meccaniche. Tornitura, fresatura, controllo qualità, assemblaggio complesso. Segue istruzioni operative con discreta autonomia tecnica."
     },
     {
@@ -367,7 +359,7 @@
      "label": "D2 – Operaio Qualificato",
      "minimo": 1979.37,
      "conting": 0,
-     "edr": 10.33,
+     "edr": 0,
      "desc": "D2: operaio con qualifica di base in lavorazioni meccaniche standardizzate. Assemblaggio, controllo visivo, movimentazione materiali con attrezzature. Opera seguendo procedure definite con supervisione periodica."
     },
     {
@@ -375,7 +367,7 @@
      "label": "D1 – Operaio Comune",
      "minimo": 1784.94,
      "conting": 0,
-     "edr": 10.33,
+     "edr": 0,
      "desc": "D1: mansioni operative non specializzate o in fase di prima qualificazione. Operazioni elementari di supporto alla produzione, pulizia impianti, carico/scarico materiali. Prima occupazione nel settore metalmeccanico."
     }
    ],

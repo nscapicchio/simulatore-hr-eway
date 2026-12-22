@@ -337,7 +337,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
       </div>
       <div class="form-row">
         <label>CCNL</label>
-        <select id="ccnl" onchange="onCcnlChange()">
+        <select id="ccnl" onchange="document.getElementById('c_scatti').value=0;document.getElementById('c_superm').value=0;onCcnlChange()">
           <!-- options populated by JS from CCNL_DATA + localStorage -->
         </select>
       </div>
@@ -367,7 +367,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
 
       <div class="form-row">
         <label>% Part-time</label>
-        <input type="number" id="parttime" value="100" min="1" max="100" step="1" onchange="calcola()">
+        <input type="number" id="parttime" value="100" min="1" max="100" step="1" oninput="ricalcolaDaComponenti()">
       </div>
       <div class="form-row">
         <label>Mesi di lavoro nell'anno</label>
@@ -383,7 +383,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
 
       <div class="form-row" id="input-ral">
         <label>RAL – Retribuzione Annua Lorda (€)</label>
-        <input type="number" id="ral" value="" placeholder="es. 28000" step="100" onchange="calcola()">
+        <input type="number" id="ral" value="" placeholder="es. 28000" step="100" onchange="ralInserita()">
       </div>
       <div class="form-row" id="input-netto" style="display:none">
         <label>Netto mensile desiderato (€)</label>
@@ -413,22 +413,22 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
       </div>
       <div class="component-row">
         <label>Scatti di anzianità (stima)</label>
-        <input type="number" id="c_scatti" value="0" step="10" onchange="calcola()">
+        <input type="number" id="c_scatti" value="0" step="10" oninput="ricalcolaDaComponenti()">
         <span class="unit">€/mese</span>
       </div>
       <div class="component-row">
         <label>Superminimo individuale</label>
-        <input type="number" id="c_superm" value="0" step="10" onchange="calcola()">
+        <input type="number" id="c_superm" value="0" step="10" oninput="ricalcolaDaComponenti()">
         <span class="unit">€/mese</span>
       </div>
       <div class="component-row">
         <label>Indennità di funzione</label>
-        <input type="number" id="c_funzione" value="0" step="10" onchange="calcola()">
+        <input type="number" id="c_funzione" value="0" step="10" oninput="ricalcolaDaComponenti()">
         <span class="unit">€/mese</span>
       </div>
       <div class="component-row">
         <label>Elemento distinto retr. (EDR)</label>
-        <input type="number" id="c_edr" value="10.33" step="0.01" onchange="calcola()">
+        <input type="number" id="c_edr" value="10.33" step="0.01" oninput="ricalcolaDaComponenti()">
         <span class="unit">€/mese</span>
       </div>
 
@@ -678,11 +678,11 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
     <ol>
       <li>Indica la <b>sede di lavoro</b> (serve per la mappa) e scegli <b>CCNL</b> e <b>livello</b>: sotto il CCNL trovi data di vigore, scadenza, prossima tranche, data dell'ultima verifica e le fonti. Il riquadro del livello mostra le mansioni previste.</li>
       <li>Imposta <b>part-time</b> e <b>mesi lavorati</b>.</li>
-      <li>Scegli la modalità: <b>Da RAL</b> (inserisci la retribuzione lorda annua), <b>Da Netto</b> (inserisci il netto mensile desiderato: l'app ricava la RAL e propone come coprire la differenza con superminimo e benefit) oppure <b>Da RAT</b> (retribuzione annua totale, variabili incluse).</li>
+      <li>Scegli la modalità: <b>Da RAL</b> (la RAL è il totale mensile × mensilità; se ne inserisci una più alta, la differenza diventa superminimo), <b>Da Netto</b> (inserisci il netto mensile desiderato: l'app ricava la RAL e propone come coprire la differenza con superminimo e benefit) oppure <b>Da RAT</b> (retribuzione annua totale, variabili incluse).</li>
     </ol>
     <h3>2. Componenti fisse e costi variabili</h3>
     <ul>
-      <li><b>Componenti fisse</b>: minimo contrattuale (automatico), contingenza/EPA, EDR, scatti, superminimo, indennità di funzione.</li>
+      <li><b>Componenti fisse</b>: minimo contrattuale (automatico), contingenza/EPA, EDR, scatti, superminimo, indennità di funzione. Ogni modifica aggiorna subito la RAL; con il part-time le voci contrattuali sono riproporzionate, mentre scatti e superminimo sono gli importi effettivi.</li>
       <li><b>Costi variabili</b> (interruttori): auto aziendale, trasferte, buoni pasto, premio/MBO, cellulare, altro. Sono <b>in aggiunta ai parametri standard</b> e sono evidenziati in arancione nel riepilogo, nel confronto e nel PDF, con totale e incidenza sul costo azienda.</li>
       <li><b>Parametri</b>: aliquote INPS datore, INAIL, IRAP, addizionali (solo per il netto) e ore annue (per il costo orario). Modificali se hai il prospetto paghe reale.</li>
     </ul>
@@ -891,8 +891,6 @@ const CCNL_DATA = {
         desc: '6° Livello: lavoratori con mansioni di esecuzione semplice. Addetti alle pulizie di punto vendita, factotum, ausiliari di negozio, addetti scaffalatura.' },
       { key: '7',  label: '7° Livello', minimo: 897.53, conting: 517.51, edr: 10.33, elem_agg: 5.16,
         desc: '7° Livello: lavoratori in fase di prima occupazione o con mansioni elementari. Prima esperienza lavorativa nel settore commercio/distribuzione, attività non qualificate.' },
-      { key: 'A',  label: 'Apprendista', minimo: 800.00, conting: 515.00, edr: 10.33,
-        desc: 'Apprendista: contratto di apprendistato professionalizzante nel settore commercio. Percorso formativo con progressione salariale, durata massima 3 anni.' },
     ],
     tredicesima: true, quattordicesima: true,
   },
@@ -908,23 +906,23 @@ const CCNL_DATA = {
     funzioneQuadro: 0,
     fonte: 'Rinnovo CCNL 22/11/2025 (Federmeccanica-Assistal / FIM-CISL, FIOM-CGIL, UILM-UIL) – minimi dal 01/06/2026; contingenza e terzo elemento a zero (assorbiti nei minimi). 13 mensilità. Indennità Quadro (A1): importo non verificato.',
     livelli: [
-      { key: 'A1', label: 'A1 – Alta Professionalità', minimo: 2907.01, conting: 0, edr: 10.33,
+      { key: 'A1', label: 'A1 – Alta Professionalità', minimo: 2907.01, conting: 0, edr: 0,
         desc: 'A1: massima categoria. Quadri e tecnici di altissima specializzazione con autonomia gestionale e decisionale completa. Responsabili di grandi funzioni aziendali (R&D, produzione, qualità), project manager senior, ingegneri capo. Coordina risorse umane, budget e strategie industriali.' },
-      { key: 'B3', label: 'B3 – Specialista Senior', minimo: 2838.99, conting: 0, edr: 10.33,
+      { key: 'B3', label: 'B3 – Specialista Senior', minimo: 2838.99, conting: 0, edr: 0,
         desc: 'B3: specialista di alto livello con esperienza consolidata. Tecnici con funzioni progettuali o di supervisione complessa, capi reparto senior, responsabili di laboratorio. Gestione autonoma di progetti, supervisione di team tecnici.' },
-      { key: 'B2', label: 'B2 – Specialista', minimo: 2542.98, conting: 0, edr: 10.33,
+      { key: 'B2', label: 'B2 – Specialista', minimo: 2542.98, conting: 0, edr: 0,
         desc: 'B2: impiegato o tecnico con alta specializzazione tecnica/amministrativa. Progettisti, programmatori CNC, analisti di qualità senior, impiegati contabili/commerciali di concetto. Autonomia nell\'esecuzione e possibile coordinamento di colleghi.' },
-      { key: 'B1', label: 'B1 – Tecnico Qualificato', minimo: 2370.33, conting: 0, edr: 10.33,
+      { key: 'B1', label: 'B1 – Tecnico Qualificato', minimo: 2370.33, conting: 0, edr: 0,
         desc: 'B1: capo turno, capo linea, tecnico qualificato con responsabilità operative. Controllo della produzione, pianificazione turni, interfaccia con uffici tecnici. Guida operatori di livello inferiore.' },
-      { key: 'C3', label: 'C3 – Operaio/Impiegato Alta Qualificazione (ex 5°)', minimo: 2211.43, conting: 0, edr: 10.33,
+      { key: 'C3', label: 'C3 – Operaio/Impiegato Alta Qualificazione (ex 5°)', minimo: 2211.43, conting: 0, edr: 0,
         desc: 'C3: livello di riferimento CCNL (ex 5° livello). Operai e impiegati con alta qualificazione. Include: operatori su macchine CN complesse, saldatori certificati, manutentori polivalenti, impiegati tecnico-commerciali. Elevata autonomia operativa.' },
-      { key: 'C2', label: 'C2 – Operaio Specializzato Senior', minimo: 2064.88, conting: 0, edr: 10.33,
+      { key: 'C2', label: 'C2 – Operaio Specializzato Senior', minimo: 2064.88, conting: 0, edr: 0,
         desc: 'C2: operaio specializzato con esperienza. Conduce impianti complessi, esegue lavorazioni di precisione, manutenzione preventiva/correttiva. Impiegati esecutivi qualificati in ambito tecnico-amministrativo.' },
-      { key: 'C1', label: 'C1 – Operaio Specializzato', minimo: 2022.12, conting: 0, edr: 10.33,
+      { key: 'C1', label: 'C1 – Operaio Specializzato', minimo: 2022.12, conting: 0, edr: 0,
         desc: 'C1: operaio qualificato con specializzazione in una o più lavorazioni meccaniche. Tornitura, fresatura, controllo qualità, assemblaggio complesso. Segue istruzioni operative con discreta autonomia tecnica.' },
-      { key: 'D2', label: 'D2 – Operaio Qualificato', minimo: 1979.37, conting: 0, edr: 10.33,
+      { key: 'D2', label: 'D2 – Operaio Qualificato', minimo: 1979.37, conting: 0, edr: 0,
         desc: 'D2: operaio con qualifica di base in lavorazioni meccaniche standardizzate. Assemblaggio, controllo visivo, movimentazione materiali con attrezzature. Opera seguendo procedure definite con supervisione periodica.' },
-      { key: 'D1', label: 'D1 – Operaio Comune', minimo: 1784.94, conting: 0, edr: 10.33,
+      { key: 'D1', label: 'D1 – Operaio Comune', minimo: 1784.94, conting: 0, edr: 0,
         desc: 'D1: mansioni operative non specializzate o in fase di prima qualificazione. Operazioni elementari di supporto alla produzione, pulizia impianti, carico/scarico materiali. Prima occupazione nel settore metalmeccanico.' },
     ],
     tredicesima: true, quattordicesima: false,
@@ -1314,6 +1312,51 @@ function imputaSuperminimo(v) {
   calcola();
 }
 
+// ══════════════════════════════════════════════════
+// RETRIBUZIONE MENSILE E RAL
+// In modalità «Da RAL» vale sempre: RAL = totale mensile × mensilità.
+// Unica eccezione: una RAL digitata sotto i minimi (_ralSotto), segnalata con un avviso.
+// ══════════════════════════════════════════════════
+let _ralSotto = null;
+
+function componentiMensili() {
+  const data = CCNL_DATA[document.getElementById('ccnl').value];
+  const livello = data.livelli.find(l => l.key === document.getElementById('livello').value);
+  if (!livello) return null;
+  const num = id => parseFloat(document.getElementById(id).value) || 0;
+  const pt = (num('parttime') || 100) / 100;
+  // minimo, contingenza, EDR e funzione sono valori a tempo pieno; scatti e superminimo sono gli importi effettivi
+  const c = {
+    data, livello, pt,
+    minimo: livello.minimo * pt,
+    conting: livello.conting * pt,
+    edr: num('c_edr') * pt,
+    funzione: num('c_funzione') * pt,
+    elemAgg: (livello.elem_agg || 0) * pt,
+    scatti: num('c_scatti'),
+    superm: num('c_superm'),
+    mensilita: nMens(data),
+  };
+  c.base = c.minimo + c.conting + c.edr + c.funzione + c.elemAgg + c.scatti; // senza superminimo
+  c.totale = c.base + c.superm;
+  return c;
+}
+
+function ricalcolaDaComponenti() { _ralSotto = null; calcola(); }
+
+// L'utente digita la RAL: l'eccedenza rispetto alle altre voci diventa superminimo
+function ralInserita() {
+  const v = parseFloat(document.getElementById('ral').value);
+  const c = componentiMensili();
+  _ralSotto = null;
+  if (c && v > 0) {
+    const sm = v / c.mensilita - c.base;
+    document.getElementById('c_superm').value = Math.max(0, Math.round(sm * 100) / 100);
+    if (sm * c.mensilita < -1) _ralSotto = v;
+  }
+  calcola();
+}
+
 function onQualificaChange() { calcola(); }
 
 function onLivelloChange() {
@@ -1330,11 +1373,7 @@ function onLivelloChange() {
   // Set indennità funzione for Quadri
   document.getElementById('c_funzione').value = funzioneQuadro(data, lv);
 
-  // Pre-populate RAL from total monthly components × mensilità
-  const _mensilita = nMens(data);
-  const _funz = funzioneQuadro(data, lv);
-  const _totaleMens = livello.minimo + livello.conting + livello.edr + _funz;
-  document.getElementById('ral').value = Math.round(_totaleMens * _mensilita);
+  _ralSotto = null; // la RAL segue le componenti
 
   calcola();
 }
@@ -1344,6 +1383,7 @@ function onLivelloChange() {
 // ══════════════════════════════════════════════════
 function setMode(m) {
   mode = m;
+  _ralSotto = null;
   ['ral','netto','rat'].forEach(x => {
     document.getElementById('mt-' + x).classList.toggle('active', x === m);
     document.getElementById('input-' + x).style.display = x === m ? 'block' : 'none';
@@ -1449,19 +1489,12 @@ function calcola() {
   const livello = ccnlData.livelli.find(l => l.key === lvKey);
   if (!livello) return;
 
-  const pt = parseFloat(document.getElementById('parttime').value) / 100;
   const mesi = parseFloat(document.getElementById('mesi').value) || 12;
 
   // Componenti fisse mensili
-  const minimo = livello.minimo * pt;
-  const conting = livello.conting * pt;
-  const edr = parseFloat(document.getElementById('c_edr').value) || 0;
-  const scatti = parseFloat(document.getElementById('c_scatti').value) || 0;
-  const funzione = parseFloat(document.getElementById('c_funzione').value) || 0;
-  const superm = parseFloat(document.getElementById('c_superm').value) || 0;
-  const elemAgg = (livello.elem_agg || 0) * pt;
-
-  const totaleMensile = minimo + conting + edr + scatti + funzione + superm + elemAgg;
+  const comp = componentiMensili();
+  const { pt, minimo, conting, edr, scatti, funzione, superm, elemAgg } = comp;
+  const totaleMensile = comp.totale;
 
   // Variabili
   const autoVal = toggles['auto'] ? (parseFloat(document.getElementById('c_auto').value) || 0) : 0;
@@ -1480,13 +1513,14 @@ function calcola() {
   const mensilita = nMens(ccnlData);
 
   if (mode === 'ral') {
-    ral = parseFloat(document.getElementById('ral').value) || (totaleMensile * mensilita);
+    ral = _ralSotto !== null ? _ralSotto : Math.round(totaleMensile * mensilita);
+    document.getElementById('ral').value = ral;
   } else if (mode === 'netto') {
     const nm = parseFloat(document.getElementById('netto_in').value) || 1500;
     ral = nettoToRal(nm);
     document.getElementById('ral').value = ral;
     // Mostra suggerimento componenti
-    const minimoRal = (livello.minimo + livello.conting + livello.edr + funzione) * mensilita;
+    const minimoRal = comp.base * mensilita;
     mostraSuggerimento(ral, minimoRal, mensilita, mesi, nm);
   } else { // rat
     const rat = parseFloat(document.getElementById('rat_in').value) || 30000;
@@ -1597,7 +1631,7 @@ function calcola() {
     gapEl.innerHTML = `⚠️ La RAL indicata (€ ${Math.round(ral).toLocaleString('it-IT')}) è superiore alle componenti elencate (€ ${Math.round(totaleMensile).toLocaleString('it-IT')} × ${mensilita} = € ${Math.round(totaleMensile * mensilita).toLocaleString('it-IT')}). Differenza: <b>€ ${Math.round(gapRal).toLocaleString('it-IT')}/anno</b> (≈ € ${sm}/mese per mensilità), non coperta da nessuna voce. <button class="btn btn-sm btn-accent" style="margin-top:4px" onclick="imputaSuperminimo(${sm})">Imputa a superminimo (€ ${sm}/mese)</button>`;
   } else if (gapRal < -50) {
     gapEl.style.display = 'block';
-    gapEl.innerHTML = `⚠️ La RAL indicata (€ ${Math.round(ral).toLocaleString('it-IT')}) è <b>inferiore</b> ai minimi CCNL del livello (€ ${Math.round(totaleMensile * mensilita).toLocaleString('it-IT')}): verificare livello e dati inseriti.`;
+    gapEl.innerHTML = `⚠️ La RAL indicata (€ ${Math.round(ral).toLocaleString('it-IT')}) è <b>inferiore</b> alle voci del livello (€ ${Math.round(totaleMensile * mensilita).toLocaleString('it-IT')}): il calcolo usa la RAL indicata. ${mode === 'ral' ? '<button class="btn btn-sm btn-accent" style="margin-top:4px" onclick="ricalcolaDaComponenti()">Riporta al minimo</button>' : ''}`;
   } else gapEl.style.display = 'none';
 
   // Bar chart
@@ -1623,7 +1657,7 @@ function calcola() {
     ccnl: ccnlData.nome, livello: livello.label, lvKey,
     desc: livello.desc,
     pt: Math.round(pt*100), mesi,
-    totaleMensile: Math.round(totaleMensile),
+    totaleMensile: Math.round(totaleMensile * 100) / 100,
     ral: Math.round(ral), rat: Math.round(rat), costoTot: Math.round(costoTot),
     nettoMensile, nettoMens, ralMens: Math.round(ral / mensilita),
     inpsDatore: Math.round(inpsDatore), tfr: Math.round(tfr),
@@ -1636,9 +1670,9 @@ function calcola() {
     buoniAnno: Math.round(buoniAnno), premioVal: Math.round(premioVal),
     cellulareAnno: Math.round(cellulareM*mesi), altroAnno: Math.round(altroM*mesi),
     ccnlVerificato: ccnlData.verificato || '', addizAliq: parseFloat(document.getElementById('addiz').value) || 0,
-    scatti: Math.round(scatti), superm: Math.round(superm),
-    edr: Math.round(edr), funzione: Math.round(funzione),
-    minimo: Math.round(minimo), conting: Math.round(conting),
+    scatti: Math.round(scatti * 100) / 100, superm: Math.round(superm * 100) / 100,
+    edr: Math.round(edr * 100) / 100, funzione: Math.round(funzione * 100) / 100,
+    minimo: Math.round((minimo + elemAgg) * 100) / 100, conting: Math.round(conting * 100) / 100,
     mensilita,
     inpsAliq: parseFloat(document.getElementById('inps_datore').value),
     inailAliq: parseFloat(document.getElementById('inail').value),
@@ -1662,7 +1696,7 @@ function mostraSuggerimento(targetRal, minimoRal, mensilita, mesi, nettoTarget) 
 
   document.getElementById('sugg-gap-text').innerHTML =
     `Per raggiungere <strong>€ ${nettoTarget.toLocaleString('it-IT')}/mese netto</strong> serve RAL <strong>€ ${Math.round(targetRal).toLocaleString('it-IT')}</strong>. ` +
-    `Il minimo CCNL copre <strong>€ ${Math.round(minimoRal).toLocaleString('it-IT')}</strong>. ` +
+    `Le voci contrattuali coprono <strong>€ ${Math.round(minimoRal).toLocaleString('it-IT')}</strong>. ` +
     `Differenza da coprire: <strong>€ ${Math.round(gap).toLocaleString('it-IT')}/anno</strong>.`;
 
   const rows = [];
@@ -1962,7 +1996,7 @@ function esportaExcel() {
     ['ORE EFFETTIVE (× % part-time)',           {f:'=(B37-B38-B39-B40-B41)*B8'}, 'h/anno', ''],  // 42 → B42
     ['',                                        '',                       '',        ''],        // 43
     ['── RAL E RAT (calcolati) ──',             '',                       '',        ''],        // 44
-    ['RAL – Retribuzione Annua Lorda',          {f:'=B19*B10'},           '€/anno',  ''],        // 45
+    ['RAL – Retribuzione Annua Lorda',          Math.abs(r.ral - r.totaleMensile * r.mensilita) > 1 ? r.ral : {f:'=B19*B10'},           '€/anno',  ''],        // 45
     ['RAT – Retribuzione Annua Totale',         {f:'=B45+B28'},           '€/anno',  ''],        // 46
     ['',                                        '',                       '',        ''],        // 47
     ['── COSTO AZIENDALE ANNUO (calcolato) ──', '',                       '',        ''],        // 48
